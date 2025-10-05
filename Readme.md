@@ -1,5 +1,3 @@
-Perfect! Here's a comprehensive README documentation for the backend:
-
 # QR Auth App - Backend Documentation
 
 A robust Node.js/Express backend API with MongoDB, featuring JWT authentication, email verification for password reset using Nodemailer, and dynamic QR code generation.
